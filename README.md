@@ -14,9 +14,29 @@ The chart also uses a color gradient to highlight employees with higher potentia
 
 ## Files
 
+- `index.html`: Interactive Plotly version ready for GitHub Pages.
 - `pay_equity_attrition_risk_3d.ipynb`: Jupyter Notebook version.
 - `pay_equity_attrition_risk_3d.py`: Python script version.
 - `.gitignore`: Ignores generated Python cache files.
+
+## View Online
+
+After GitHub Pages is enabled, the interactive chart can be viewed at:
+
+```text
+https://jesubarba123.github.io/Pay-Equity-and-Talent-Attrition-Risk/
+```
+
+To enable it in GitHub:
+
+1. Open the repository on GitHub.
+2. Go to **Settings**.
+3. Go to **Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch **main** and folder **/** root.
+6. Click **Save**.
+
+GitHub may take a minute or two to publish the page.
 
 ## Requirements
 
